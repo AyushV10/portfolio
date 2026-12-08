@@ -74,6 +74,14 @@ export const profile = {
   
   export const projects: Project[] = [
     {
+        title: "Fruits Bonanza (PixiJS Slot)",
+        description:
+          "A browser-based 5-reel slot game built with PixiJS. It uses a single payline, and a win is triggered when matching symbols land on the middle line. The HUD shows win, pay, credit and bet.",
+        tech: ["PixiJS", "JavaScript"],
+        github: "https://github.com/AyushV10/SlotGame2",
+        image: "/projects/fruits-bonanza.png",
+    },
+    {
       title: "Slot Game (Unity)",
       description:
         "A slot game built in Unity with C#, covering reel logic, win evaluation, and UI.",

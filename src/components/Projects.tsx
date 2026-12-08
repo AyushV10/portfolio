@@ -15,7 +15,7 @@ export default function Projects() {
               <img
                 src={project.image}
                 alt={`${project.title} screenshot`}
-                className="mb-4 aspect-video w-full rounded-lg object-cover"
+                className="mb-4 aspect-video w-full rounded-lg object-cover object-center"
               />
             )}
 
