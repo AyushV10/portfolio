@@ -76,14 +76,14 @@ export const profile = {
     {
       title: "Slot Game (Unity)",
       description:
-        "A slot game built in Unity with C#, covering reel logic, win evaluation, and UI. (Edit this to describe features you're proud of.)",
+        "A slot game built in Unity with C#, covering reel logic, win evaluation, and UI.",
       tech: ["Unity", "C#"],
       github: "https://github.com/AyushV10/SlotGameUnity",
     },
     {
       title: "Cube Runner",
       description:
-        "A runner-style game where you dodge obstacles as speed increases. (Edit this so it matches what you actually built.)",
+        "A runner-style game where you dodge obstacles as speed increases.",
       tech: ["Unity", "C#"],
       github: "https://github.com/AyushV10/Cuberunner",
     },
