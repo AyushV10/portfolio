@@ -87,6 +87,7 @@ export const profile = {
         "A slot game built in Unity with C#, covering reel logic, win evaluation, and UI.",
       tech: ["Unity", "C#"],
       github: "https://github.com/AyushV10/SlotGameUnity",
+      image: "/projects/slot-unity.png",
     },
     {
       title: "Cube Runner",
