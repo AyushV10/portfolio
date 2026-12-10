@@ -95,6 +95,8 @@ export const profile = {
         "A runner-style game where you dodge obstacles as speed increases.",
       tech: ["Unity", "C#"],
       github: "https://github.com/AyushV10/Cuberunner",
+      image: "/projects/cube-runner.png"
+
     },
     {
       title: "StocksToday",
@@ -102,7 +104,9 @@ export const profile = {
         "A live stock tracking web app built with React, deployed on GitHub Pages.",
       tech: ["React", "JavaScript"],
       github: "https://github.com/AyushV10/StocksTodayReact",
+      image: "/projects/stocks-today.png",
       live: "https://ayushv10.github.io/StocksTodayReact",
+      
     },
   ]
 
