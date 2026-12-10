@@ -7,7 +7,7 @@ export const profile = {
     email: "ayush.varshney2496@gmail.com",
     github: "https://github.com/AyushV10",
     linkedin: "https://linkedin.com/in/ayush-varshney-24101996",
-    resume: "/AyushVarshney_Resume.pdf",
+    resume: "/AV_Frontend_Dec2026.pdf",
   }
   export type Job = {
     role: string
